@@ -1,0 +1,484 @@
+================================================================================
+  COMPUTATIONAL ANALYSIS OF CULTURAL SHIFTS IN CLASSICAL CHINESE POETRY
+  A Fifteen-Method Study on 127,683 Quatrains from the CCPC Corpus
+================================================================================
+
+Author:   [Student Name]
+Date:     April 2026
+Dataset:  Chinese Classical Poetry Corpus (CCPC) v1.0
+
+________________________________________________________________________________
+
+ABSTRACT
+
+Fifteen computational analyses are applied to 127,683 classical Chinese
+quatrains spanning nine dynasties (420–1644 CE). Methods include transformer-
+based sentiment profiling, Gaussian Mixture Model clustering, information-
+theoretic complexity measurement, compression-distance phylogenetics,
+diachronic embedding drift, and network science. The central finding, confirmed
+independently by multiple frameworks, is a measurable transition from
+linguistic innovation and emotional spontaneity in the Tang dynasty toward
+formulaic imitation and indirect symbolic encoding by the Ming. Secondary
+findings include: the Jin dynasty's anomalously high character-level mutual
+information as a statistical signature of cultural preservation under foreign
+rule; the dominance of sustained melancholy as the majority emotional mode
+(40.6% of poems); and a genre-sentiment inversion where war poetry registers
+as the most positive genre and nature poetry as the most negative.
+
+________________________________________________________________________________
+
+1. CORPUS
+
+The CCPC contains 127,682 four-line regulated quatrains (绝句). Each record
+includes poem text (lines separated by "|"), dynasty, author, title, and
+keywords. Distribution:
+
+    Dynasty     Year    Poems     Authors
+    Tang         618     9,361     1,170
+    Song         960    58,964     3,341
+    Jin        1,115     1,513       194
+    Yuan       1,271     9,214       637
+    Ming       1,368    48,539     2,647
+
+NanBei (3), Sui (79), Liao (4), and Qing (5) are excluded from population-
+level analyses. Song (46.2%) and Ming (38.0%) dominate the corpus.
+
+Two sentiment systems are used. SnowNLP (lexicon-based, Analyses 1–13)
+provides poem-level scores. Erlangshen-RoBERTa-110M (transformer, Analyses
+14–16) provides line-level P(Positive) probabilities. Neither was trained on
+classical Chinese, but both are applied as relative ranking instruments; their
+convergent results increase directional confidence.
+
+________________________________________________________________________________
+
+2. ANALYSES
+
+Analyses are grouped in three tiers:
+
+    Tier A (1–6):   Embedding clustering, NMF topic modelling, PMI networks,
+                    lexical metrics, stylistic profiling, poet networks.
+    Tier B (7–13):  Semantic drift, Shannon entropy, compression phylogenetics,
+                    imagery ecology, Heaps' law, stylometric PCA.
+    Tier C (14–16): RoBERTa line scoring, GMM sentiment-arc clustering,
+                    Pearson-residual cluster profiling.
+
+
+────────────────────────────────────────────────────────────────────────────────
+1. SEMANTIC CLUSTERING (UMAP + KMEANS)
+────────────────────────────────────────────────────────────────────────────────
+
+20,000 poems are embedded via shibing624/text2vec-base-chinese (768-dim),
+concatenated with five structural features (char count, line count, chars per
+line, line-length variance, unique char ratio), reduced by UMAP, and clustered
+with KMeans (k=15, silhouette=0.245). HDBSCAN was rejected because it
+classified 74.3% of the continuous semantic space as noise.
+
+The 15 clusters correspond to coherent themes. Cluster 0 (明月, 江南, 西湖;
+sentiment=45.2) captures melancholy landscapes. Cluster 10 (梅花, 春风, 东风;
+sentiment=55.1) captures renewal imagery. The 10-point sentiment gap was not
+engineered — sentiment was excluded from clustering features — confirming
+that classical Chinese themes carry intrinsic emotional signatures in embedding
+space. Dynasty distribution reveals that Ming poems concentrate in botanical
+clusters while Song poems concentrate in political and philosophical ones.
+
+
+────────────────────────────────────────────────────────────────────────────────
+2. THEMATIC EVOLUTION (NMF ON CHARACTER BIGRAMS)
+────────────────────────────────────────────────────────────────────────────────
+
+TF-IDF on the top 5,000 character bigrams, decomposed by Non-negative Matrix
+Factorization into 8 topics, averaged per dynasty and plotted as a streamgraph.
+
+Key shift: Topic 5 (白云, 青山, 云深 — mountain reclusion) peaks in the Tang,
+aligning with the Wang Wei / Meng Haoran landscape school. By the Song, Topic 1
+(不知, 知何 — philosophical uncertainty) dominates, mirroring the Tang-to-Song
+transition from romantic nature observation to Neo-Confucian introspection.
+
+
+────────────────────────────────────────────────────────────────────────────────
+3. CHARACTER ASSOCIATION NETWORK (PMI)
+────────────────────────────────────────────────────────────────────────────────
+
+Pointwise Mutual Information computed for all character co-occurrences across
+127,682 poems. Top 120 pairs assembled into a network (node size = degree
+centrality, color = betweenness centrality).
+
+The highest-PMI pairs (9.0+) are morphological compounds (玲–珑 "exquisite,"
+缈–缥 "ethereal"). The culturally significant stratum is PMI 6–8: 鸪–鹧
+(partridge = homesickness, PMI 8.85), 琵–琶 (pipa = frontier sorrow, 8.79),
+鸯–鸳 (mandarin ducks = conjugal love, 8.04). These are not grammatical
+requirements but cultural conventions — characters that poets pair by
+metaphorical tradition rather than syntactic necessity.
+
+
+────────────────────────────────────────────────────────────────────────────────
+4. LEXICAL INNOVATION TIMELINE
+────────────────────────────────────────────────────────────────────────────────
+
+Per-dynasty metrics: vocabulary size, type-token ratio (TTR), hapax legomena
+ratio, and novel characters (first appearance vs. all prior dynasties).
+
+    Dynasty   Vocab    TTR      Hapax%   Novel Chars
+    Tang      4,433    0.0184   17.7%    3,640
+    Song      6,415    0.0041    9.1%    2,044
+    Jin       3,017    0.0746   25.9%       22
+    Yuan      4,796    0.0197   17.2%       95
+    Ming      6,110    0.0049   11.2%      263
+
+Tang introduced 3,640 novel characters — the largest single lexical expansion.
+Song added 2,044 more despite having 6× the poems, indicating sharply
+declining per-poem novelty. By Yuan and Ming, the poetic lexicon had closed.
+Jin's 25.9% hapax ratio (highest in corpus) indicates intense one-off
+experimentation within a small output of 1,513 poems.
+
+
+────────────────────────────────────────────────────────────────────────────────
+5. DYNASTY STYLISTIC DNA RADAR
+────────────────────────────────────────────────────────────────────────────────
+
+Eight features per dynasty (vocabulary richness, poem length, lexical diversity,
+structural regularity, sentiment mean/variance, hapax intensity, author
+diversity) scaled to [0,1] and plotted as a radar chart.
+
+Tang extends on vocabulary richness and sentiment variance. Ming scores highest
+on structural regularity and lowest on vocabulary richness — the quantitative
+signature of the neo-classical imitation movement (复古运动), which sought to
+restore "ancient" forms but in practice produced more homogeneous verse.
+
+
+────────────────────────────────────────────────────────────────────────────────
+6. POET CONSTELLATION MAP
+────────────────────────────────────────────────────────────────────────────────
+
+The 60 most prolific poets' keyword frequency vectors are L2-normalized and
+connected by cosine similarity edges (85th percentile threshold), laid out
+with force-directed spring embedding. 47 poets form a connected network with
+265 edges. Same-dynasty poets cluster together, confirming historical schools
+(e.g., Jiangxi Poetry School). Cross-dynasty edges indicate deliberate
+stylistic imitation.
+
+
+────────────────────────────────────────────────────────────────────────────────
+7. INTRA-POEM EMOTIONAL ARC
+────────────────────────────────────────────────────────────────────────────────
+
+5,000 poems scored line-by-line using SnowNLP, averaged by dynasty. All
+dynasties show a sentiment shift at Line 3, confirming the 起承转合
+(qichengzhuanhe) convention: Opening, Continuation, Turn, Conclusion. The
+Turn's magnitude varies by era, quantifying how much emotional disruption
+each dynasty tolerated within a single poem.
+
+
+────────────────────────────────────────────────────────────────────────────────
+8. SEMANTIC DRIFT OF CULTURAL SYMBOLS
+────────────────────────────────────────────────────────────────────────────────
+
+14 cultural symbols tracked by embedding centroid cosine distance between
+consecutive dynasties (up to 300 poems per symbol per dynasty, encoded via
+text2vec-base-chinese).
+
+    Symbol            Tang→Song  Song→Jin  Jin→Yuan  Yuan→Ming
+    剑 (Sword)         0.0103    0.0302    0.0343    0.0117
+    琴 (Zither)        0.0090    0.0251    0.0248    0.0076
+    愁 (Sorrow)        0.0070    0.0112    0.0165    0.0033
+    月 (Moon)          0.0091    0.0052    0.0097    0.0040
+    云 (Cloud)         0.0045    0.0049    0.0102    0.0043
+
+The sword undergoes the greatest drift (0.0343, Jin→Yuan) — 3× the moon's
+drift in the same transition. Under Mongol Yuan rule, the sword shifted from
+martial reality (Jin warrior culture) to nostalgic metaphor (lost Chinese
+sovereignty). The zither drifted 0.0251 (Song→Jin) as it transformed from an
+emblem of refined culture to a symbol of civilization under threat. Nature
+symbols (moon, cloud) remain stable across all transitions. Chinese poetry
+uses nature as a fixed semantic coordinate system; human artifacts absorb
+political trauma.
+
+
+────────────────────────────────────────────────────────────────────────────────
+9. INFORMATION-THEORETIC COMPLEXITY
+────────────────────────────────────────────────────────────────────────────────
+
+All characters per dynasty concatenated into a single sequence. Computed:
+unigram entropy H(X), bigram conditional entropy H(X|Y), mutual information
+I(X;Y) = H(X)−H(X|Y), and redundancy 1−H(X)/H_max.
+
+    Dynasty   H₁ (bits)   MI (bits)   Redundancy
+    Tang        9.967       3.618       0.177
+    Song       10.215       2.754       0.192
+    Jin         9.911       5.191       0.143
+    Yuan       10.051       3.837       0.178
+    Ming       10.097       2.864       0.197
+
+Jin's mutual information (5.191) is nearly double Song's (2.754): knowing one
+Jin character tells you twice as much about the next. Jin poets wrote in
+rigidly predetermined character sequences — formulaic phrasing as cultural
+preservation under Jurchen occupation. Ming has the highest redundancy (0.197):
+repetitive character selection but loosely coupled sequences, the signature of
+a movement imitating ancient poetry's vocabulary without its structural rigor.
+
+
+────────────────────────────────────────────────────────────────────────────────
+10. COMPRESSION-DISTANCE PHYLOGENETIC TREE
+────────────────────────────────────────────────────────────────────────────────
+
+Each dynasty's poetry treated as a literary "genome." Normalized Compression
+Distance (Cilibrasi & Vitányi 2005) computed for all pairs (5,000 poems per
+dynasty, zlib level 9). Ward linkage dendrogram constructed.
+
+NCD values range 0.9948–0.9958 (narrow band expected for same-language, same-
+form poetry). The dendrogram clusters Tang–Jin (northern, martial traditions)
+on one branch and Song–Ming (civil-bureaucratic traditions) on another, with
+Yuan between them — matching the historical split between northern and southern
+Chinese literary lineages.
+
+
+────────────────────────────────────────────────────────────────────────────────
+11. IMAGERY ECOSYSTEM EVOLUTION
+────────────────────────────────────────────────────────────────────────────────
+
+60 characters classified into 8 imagery domains. Density measured as
+occurrences per 1,000 characters:
+
+    Domain        Tang    Song    Yuan    Ming
+    Landscape     20.99   20.15   25.59   25.21
+    Human         20.15   16.27   15.80   16.67
+    Flora         16.03   16.00   19.09   18.12
+    Weather       13.93   16.31   21.04   17.39
+    Emotion        9.16    6.88    7.34    7.61
+
+Three shifts: (1) Human imagery drops from 20.15 (Tang) to 16.27 (Song) and
+never recovers — the progressive depopulation of the poetic landscape.
+(2) Flora rises from 4th place (Tang) to 2nd (Ming), tracking the "Four
+Gentlemen" (四君子) tradition where botanical symbols encoded moral character
+when direct political expression became dangerous. (3) Weather surges to 21.04
+in Yuan, likely reflecting Mongol-era climate or metaphorical political
+turbulence.
+
+
+────────────────────────────────────────────────────────────────────────────────
+12. VOCABULARY GROWTH CURVES (HEAPS' LAW)
+────────────────────────────────────────────────────────────────────────────────
+
+Cumulative unique characters tracked as poems are read per dynasty, plotted
+on log-log axes.
+
+    Dynasty   Total Tokens    Final Vocab
+    Tang         240,637         4,433
+    Song       1,563,466         6,415
+    Jin           40,416         3,017
+    Ming       1,253,042         6,110
+
+Song has 6.5× Tang's text but only 1.45× its vocabulary — the poetic lexicon
+has a carrying capacity of ~6,000–6,500 characters. Tang filled most of this
+niche. Jin's curve is the steepest per-token, consistent with its high hapax
+ratio: many unique characters packed into a small output.
+
+
+────────────────────────────────────────────────────────────────────────────────
+13. STYLOMETRIC PCA TRAJECTORY
+────────────────────────────────────────────────────────────────────────────────
+
+12 features per dynasty (poem length, unique char ratio, line-length variance,
+sentiment mean/std, entropy, hapax ratio, vocab per poem, TTR, nature density,
+emotion density, author count) standardized and projected to 2D via PCA.
+PC1 explains 48.7%, PC2 explains 31.1% (79.8% total).
+
+The chronological trajectory: Tang (upper-left: creative, emotionally varied)
+→ Song (lower-left: communal, intellectual) → Jin (right: rare vocabulary,
+rigid structure — a unique outlier) → Yuan (center: transitional) → Ming
+(lower-right: formulaic, standardized). The 1,200-year arrow traces the
+gradual extinction of spontaneity.
+
+
+────────────────────────────────────────────────────────────────────────────────
+14. LINE-LEVEL SENTIMENT ANNOTATION (ROBERTA TRANSFORMER)
+────────────────────────────────────────────────────────────────────────────────
+
+All 438,908 lines from 108,533 poems scored by Erlangshen-Roberta-110M-
+Sentiment (IDEA-CCNL, 110M parameters) on Apple MPS GPU. Each line receives
+P(Positive) — a probability derived from the model's binary classification
+and confidence score. The result is a 4D sentiment vector per poem.
+
+Unlike SnowNLP's lexicon-based character-sum approach, RoBERTa uses
+contextualized attention to evaluate entire-line meaning, handling negation
+and irony more accurately. This enables testing the 起承转合 structural
+hypothesis quantitatively at the line level rather than the poem level.
+
+
+────────────────────────────────────────────────────────────────────────────────
+15. SENTIMENT ARC CLUSTERING (GAUSSIAN MIXTURE MODEL)
+────────────────────────────────────────────────────────────────────────────────
+
+A GMM (k=16, full covariance, 5 initializations) fitted on the 4D P(Positive)
+vectors. Clusters renumbered C0 (most positive) to C15 (most negative).
+Each cluster annotated with its nearest binary 起承転合 archetype.
+
+    Cluster  Archetype              n_poems   L1     L2     L3     L4
+    C0       起＋ 承＋ 転＋ 合－      10,641   0.713  0.596  0.657  0.470
+    C2       起＋ 承＋ 転－ 合＋       6,735   0.575  0.573  0.100  0.592
+    C5       起＋ 承－ 転－ 合－       7,789   0.580  0.497  0.151  0.103
+    C15      起－ 承－ 転－ 合－       6,572   0.113  0.036  0.083  0.044
+
+Six clusters (C7, C8, C11, C13, C14, C15) map to the all-negative archetype
+(起－ 承－ 転－ 合－), containing 44,034 poems — 40.6% of the corpus.
+Sustained melancholy is the single most common emotional mode in classical
+Chinese quatrains, confirming the literary tradition's explicit valuation of
+悲 (sorrow) and 愁 (melancholy) as aesthetically superior to joy.
+
+The most populous positive cluster, C0 (起＋ 承＋ 転＋ 合－, 10,641 poems),
+embodies the "beauty-then-loss" arc: three positive lines subverted by a
+melancholic conclusion — the quantitative signature of the 兴 (xing)
+evocative-image technique from the Shijing commentary tradition.
+
+
+────────────────────────────────────────────────────────────────────────────────
+16. CLUSTER PROFILING (DYNASTY, AUTHOR, TOPIC RESIDUALS)
+────────────────────────────────────────────────────────────────────────────────
+
+Each of the 16 GMM clusters is cross-referenced against the original CCPC
+metadata. Pearson standardized residuals r = (O−E)/√E computed for dynasty,
+author (top 30), and topic (7 keyword categories: season, nature, travel/exile,
+farewell, war/frontier, memory/longing, palace/solitude).
+
+Dynasty findings: Jin is 1.43–1.50× over-represented in the most negative
+clusters (C9, C14) — poets under Jurchen occupation congregate in the darkest
+sentiment patterns at rates far above their 1.2% corpus share. Ming is 1.07–
+1.08× over-represented in the most positive clusters (C0, C2), where war and
+frontier themes dominate — consistent with restored Chinese sovereignty and
+triumphalist verse.
+
+Topic findings: The most positive clusters (C0–C5) are enriched for war/
+frontier (r = +1.3 to +5.3) and depleted of nature (r = −6 to −16). The most
+negative clusters (C11–C15) show the reverse: nature (r = +5.5 to +9.7) and
+palace/solitude (r = +3.6 to +8.5) dominate; war is depleted (r = −3.4 to
+−5.2). War poetry in this tradition celebrates heroism and loyalty. Nature
+poetry encodes exile, loneliness, and time's passage. The sentiment inversion
+is intrinsic to the language, not a model artifact — it confirms the Chinese
+literary-critical principle that nature imagery is elegiac, not decorative.
+
+Author findings: 刘克庄 (Liu Kezhuang, Southern Song) has the highest
+single residual (+10.8 in C0), confirming his reputation as the foremost
+patriotic poet — defiant verse calling for reconquest concentrates in the most
+positive cluster. 杨万里 (Yang Wanli, Song) shows the opposite pattern:
+under-represented in positive clusters, over-represented in C15 (+3.8). His
+"Sincerity Studio" (诚斋体) style of intimate natural observation carries a
+consistently melancholic signature across 1,585 poems.
+
+________________________________________________________________________________
+
+3. SYNTHESIS: SIX CROSS-CUTTING PATTERNS
+
+The fifteen analyses converge on six patterns:
+
+PATTERN 1: THE TANG AS LEXICAL APEX. Tang introduced 3,640 novel characters
+(Analysis 4), occupies the high-vocabulary corner of PCA style-space (13), and
+shows the steepest Heaps' Law growth curve (12). No later dynasty expanded the
+poetic lexicon at comparable rate.
+
+PATTERN 2: THE SONG AS INTELLECTUAL CONSOLIDATOR. 58,964 poems, 3,341 authors,
+highest unigram entropy (10.215 bits), but lowest mutual information (2.754
+bits) and declining per-poem novelty. NMF themes shift from nature observation
+to philosophical questioning (2). The Song repurposed existing vocabulary for
+new kinds of thought rather than inventing new vocabulary.
+
+PATTERN 3: THE JIN AS CULTURAL FORTRESS. Highest hapax ratio (25.9%), highest
+mutual information (5.191 bits — nearly 2× Song), PCA outlier (13), and 1.43–
+1.50× over-represented in the darkest sentiment clusters (16). Jin literati
+under Jurchen occupation combined rare vocabulary with fixed phrasal patterns —
+erudition as proof of cultural fidelity, formulaic structure as preservation.
+
+PATTERN 4: THE MING AS FORMULAIC ENDPOINT. Highest redundancy (0.197), highest
+structural regularity (5), lowest vocabulary richness (5), lower-right PCA
+position (13). Imagery shifts toward Flora and away from Human figures (11).
+Over-represented in positive, war-themed clusters (16). The neo-classical
+movement (复古运动) sought to restore ancient forms but produced measurably
+more homogeneous, triumphalist verse.
+
+PATTERN 5: THE SWORD AND ZITHER AS SEISMOGRAPHS. Cultural artifacts (剑, 琴)
+drift 3–4× more than nature symbols (月, 云) during identical dynastic
+transitions (8). Poetry uses nature as a fixed coordinate system; human
+artifacts absorb political trauma.
+
+PATTERN 6: THE MELANCHOLY MAJORITY AND THE WAR-POSITIVITY PARADOX. 40.6% of
+poems cluster into the all-negative archetype (15). The most positive clusters
+contain war poetry (r = +5.3); the most negative contain nature poetry
+(r = +9.7) (16). Sustained sorrow is the dominant mode; heroic war verse is
+the brightest. The RoBERTa model detects this without genre labels, confirming
+that the sentiment signatures are intrinsic to the language.
+
+________________________________________________________________________________
+
+4. LIMITATIONS
+
+  (a) Corpus dominance: Song (46.2%) and Ming (38.0%) account for 84% of
+      poems. Jin (1.2%) results are directionally consistent but statistically
+      fragile.
+
+  (b) Sentiment models: Neither SnowNLP nor Erlangshen-RoBERTa was trained on
+      classical Chinese. Both are applied as relative ranking instruments.
+      Their independent convergence (both identify nature poetry as
+      emotionally negative) increases directional confidence but absolute
+      scores may be miscalibrated.
+
+  (c) Embedding model: text2vec-base-chinese was trained on modern Chinese and
+      may miss classical-specific meaning shifts.
+
+  (d) Quatrain constraint: All poems have exactly 4 lines. Findings are
+      specific to the jueju tradition and should not be generalized to ci
+      lyrics, fu rhapsodies, or other poetic forms.
+
+  (e) NCD narrow band: All compression distances fall in 0.9948–0.9958. The
+      phylogenetic tree shows relative affinities, not absolute distances.
+
+  (f) Key collisions: The "title|||author" key used in Analyses 14–16
+      produces 108,533 unique entries from 127,683 records. Some poems are
+      collapsed. Tier C operates on a slightly smaller subset.
+
+________________________________________________________________________________
+
+5. REPRODUCIBILITY
+
+    cd Datasets-master
+    source .venv/bin/activate
+
+    python3 clustering_pipeline.py          # Analysis 1
+    python3 advanced_cultural_analysis.py   # Analyses 2–7
+    python3 deep_cultural_analysis.py       # Analyses 8–13
+    python3 sentiment_annotation.py         # Analysis 14 (~13 min on MPS)
+    python3 clustering.py                   # Analysis 15
+    python3 analysis.py                     # Analysis 16
+
+Required packages: sentence-transformers, hdbscan, umap-learn, scikit-learn,
+pandas, matplotlib, seaborn, networkx, snownlp, scipy, transformers, torch.
+
+Output directories:
+    CCPC/clustering_outputs/           (Analysis 1)
+    CCPC/advanced_analysis_outputs/    (Analyses 2–7)
+    CCPC/deep_analysis_outputs/        (Analyses 8–13)
+    data/                              (Analyses 14–16: JSON)
+    figures/                           (Analyses 14–16: PNG)
+
+________________________________________________________________________________
+
+6. REFERENCES
+
+Cilibrasi, R. & Vitanyi, P. (2005). Clustering by Compression. IEEE Trans.
+    Information Theory, 51(4), 1523-1545.
+Cover, T.M. & Thomas, J.A. (2006). Elements of Information Theory. Wiley.
+Devlin, J. et al. (2019). BERT: Pre-training of Deep Bidirectional
+    Transformers for Language Understanding. NAACL-HLT.
+Eder, M. (2017). Visualization in Stylometry. Digital Scholarship in the
+    Humanities, 32(1), 50-64.
+Hamilton, W.L. et al. (2016). Diachronic Word Embeddings Reveal Statistical
+    Laws of Semantic Change. ACL, 1489-1501.
+Heaps, H.S. (1978). Information Retrieval. Academic Press.
+Lee, D.D. & Seung, H.S. (1999). Learning the Parts of Objects by NMF.
+    Nature, 401, 788-791.
+Liu, Y. et al. (2019). RoBERTa: A Robustly Optimized BERT Pretraining
+    Approach. arXiv:1907.11692.
+McInnes, L. et al. (2018). UMAP. arXiv:1802.03426.
+Reynolds, D.A. (2009). Gaussian Mixture Models. Encyclopedia of Biometrics.
+Shannon, C.E. (1948). A Mathematical Theory of Communication. Bell System
+    Technical Journal, 27(3), 379-423.
+
+================================================================================

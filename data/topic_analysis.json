@@ -1,0 +1,514 @@
+[
+  {
+    "cluster_id": 0,
+    "size": 10641,
+    "topic_counts": {
+      "season": 1998,
+      "nature": 4654,
+      "travel / exile": 1151,
+      "farewell": 981,
+      "war / frontier": 357,
+      "memory / longing": 878,
+      "palace / solitude": 1073
+    },
+    "topic_props": {
+      "season": 0.1878,
+      "nature": 0.4374,
+      "travel / exile": 0.1082,
+      "farewell": 0.0922,
+      "war / frontier": 0.0335,
+      "memory / longing": 0.0825,
+      "palace / solitude": 0.1008
+    },
+    "residuals": {
+      "season": -15.866,
+      "nature": -14.841,
+      "travel / exile": -9.55,
+      "farewell": -4.891,
+      "war / frontier": 5.315,
+      "memory / longing": -4.068,
+      "palace / solitude": -8.174
+    },
+    "top_topic": "war / frontier"
+  },
+  {
+    "cluster_id": 1,
+    "size": 8449,
+    "topic_counts": {
+      "season": 1999,
+      "nature": 4083,
+      "travel / exile": 1109,
+      "farewell": 868,
+      "war / frontier": 233,
+      "memory / longing": 778,
+      "palace / solitude": 871
+    },
+    "topic_props": {
+      "season": 0.2366,
+      "nature": 0.4833,
+      "travel / exile": 0.1313,
+      "farewell": 0.1027,
+      "war / frontier": 0.0276,
+      "memory / longing": 0.0921,
+      "palace / solitude": 0.1031
+    },
+    "residuals": {
+      "season": -5.456,
+      "nature": -7.502,
+      "travel / exile": -2.901,
+      "farewell": -1.406,
+      "war / frontier": 1.288,
+      "memory / longing": -0.766,
+      "palace / solitude": -6.708
+    },
+    "top_topic": "war / frontier"
+  },
+  {
+    "cluster_id": 2,
+    "size": 6735,
+    "topic_counts": {
+      "season": 1557,
+      "nature": 3241,
+      "travel / exile": 925,
+      "farewell": 681,
+      "war / frontier": 238,
+      "memory / longing": 560,
+      "palace / solitude": 765
+    },
+    "topic_props": {
+      "season": 0.2312,
+      "nature": 0.4812,
+      "travel / exile": 0.1373,
+      "farewell": 0.1011,
+      "war / frontier": 0.0353,
+      "memory / longing": 0.0831,
+      "palace / solitude": 0.1136
+    },
+    "residuals": {
+      "season": -5.731,
+      "nature": -6.925,
+      "travel / exile": -1.271,
+      "farewell": -1.66,
+      "war / frontier": 5.15,
+      "memory / longing": -3.067,
+      "palace / solitude": -3.594
+    },
+    "top_topic": "war / frontier"
+  },
+  {
+    "cluster_id": 3,
+    "size": 8832,
+    "topic_counts": {
+      "season": 2087,
+      "nature": 4423,
+      "travel / exile": 1192,
+      "farewell": 909,
+      "war / frontier": 269,
+      "memory / longing": 814,
+      "palace / solitude": 996
+    },
+    "topic_props": {
+      "season": 0.2363,
+      "nature": 0.5008,
+      "travel / exile": 0.135,
+      "farewell": 0.1029,
+      "war / frontier": 0.0305,
+      "memory / longing": 0.0922,
+      "palace / solitude": 0.1128
+    },
+    "residuals": {
+      "season": -5.632,
+      "nature": -5.434,
+      "travel / exile": -2.046,
+      "farewell": -1.384,
+      "war / frontier": 3.017,
+      "memory / longing": -0.757,
+      "palace / solitude": -4.328
+    },
+    "top_topic": "war / frontier"
+  },
+  {
+    "cluster_id": 4,
+    "size": 6627,
+    "topic_counts": {
+      "season": 1737,
+      "nature": 3494,
+      "travel / exile": 942,
+      "farewell": 700,
+      "war / frontier": 199,
+      "memory / longing": 671,
+      "palace / solitude": 803
+    },
+    "topic_props": {
+      "season": 0.2621,
+      "nature": 0.5272,
+      "travel / exile": 0.1421,
+      "farewell": 0.1056,
+      "war / frontier": 0.03,
+      "memory / longing": 0.1013,
+      "palace / solitude": 0.1212
+    },
+    "residuals": {
+      "season": -0.815,
+      "nature": -1.787,
+      "travel / exile": -0.227,
+      "farewell": -0.527,
+      "war / frontier": 2.394,
+      "memory / longing": 1.749,
+      "palace / solitude": -1.848
+    },
+    "top_topic": "war / frontier"
+  },
+  {
+    "cluster_id": 5,
+    "size": 7789,
+    "topic_counts": {
+      "season": 2053,
+      "nature": 4173,
+      "travel / exile": 1131,
+      "farewell": 876,
+      "war / frontier": 217,
+      "memory / longing": 762,
+      "palace / solitude": 1011
+    },
+    "topic_props": {
+      "season": 0.2636,
+      "nature": 0.5358,
+      "travel / exile": 0.1452,
+      "farewell": 0.1125,
+      "war / frontier": 0.0279,
+      "memory / longing": 0.0978,
+      "palace / solitude": 0.1298
+    },
+    "residuals": {
+      "season": -0.633,
+      "nature": -0.918,
+      "travel / exile": 0.467,
+      "farewell": 1.267,
+      "war / frontier": 1.393,
+      "memory / longing": 0.914,
+      "palace / solitude": 0.114
+    },
+    "top_topic": "war / frontier"
+  },
+  {
+    "cluster_id": 6,
+    "size": 6387,
+    "topic_counts": {
+      "season": 1708,
+      "nature": 3468,
+      "travel / exile": 957,
+      "farewell": 757,
+      "war / frontier": 138,
+      "memory / longing": 606,
+      "palace / solitude": 751
+    },
+    "topic_props": {
+      "season": 0.2674,
+      "nature": 0.543,
+      "travel / exile": 0.1498,
+      "farewell": 0.1185,
+      "war / frontier": 0.0216,
+      "memory / longing": 0.0949,
+      "palace / solitude": 0.1176
+    },
+    "residuals": {
+      "season": 0.021,
+      "nature": -0.048,
+      "travel / exile": 1.401,
+      "farewell": 2.621,
+      "war / frontier": -1.878,
+      "memory / longing": 0.061,
+      "palace / solitude": -2.611
+    },
+    "top_topic": "farewell"
+  },
+  {
+    "cluster_id": 7,
+    "size": 6659,
+    "topic_counts": {
+      "season": 1888,
+      "nature": 3690,
+      "travel / exile": 994,
+      "farewell": 754,
+      "war / frontier": 169,
+      "memory / longing": 637,
+      "palace / solitude": 899
+    },
+    "topic_props": {
+      "season": 0.2835,
+      "nature": 0.5541,
+      "travel / exile": 0.1493,
+      "farewell": 0.1132,
+      "war / frontier": 0.0254,
+      "memory / longing": 0.0957,
+      "palace / solitude": 0.135
+    },
+    "residuals": {
+      "season": 2.564,
+      "nature": 1.186,
+      "travel / exile": 1.309,
+      "farewell": 1.361,
+      "war / frontier": 0.016,
+      "memory / longing": 0.269,
+      "palace / solitude": 1.287
+    },
+    "top_topic": "season"
+  },
+  {
+    "cluster_id": 8,
+    "size": 7229,
+    "topic_counts": {
+      "season": 1995,
+      "nature": 4073,
+      "travel / exile": 1100,
+      "farewell": 828,
+      "war / frontier": 203,
+      "memory / longing": 691,
+      "palace / solitude": 948
+    },
+    "topic_props": {
+      "season": 0.276,
+      "nature": 0.5634,
+      "travel / exile": 0.1522,
+      "farewell": 0.1145,
+      "war / frontier": 0.0281,
+      "memory / longing": 0.0956,
+      "palace / solitude": 0.1311
+    },
+    "residuals": {
+      "season": 1.429,
+      "nature": 2.307,
+      "travel / exile": 2.014,
+      "farewell": 1.757,
+      "war / frontier": 1.46,
+      "memory / longing": 0.261,
+      "palace / solitude": 0.427
+    },
+    "top_topic": "nature"
+  },
+  {
+    "cluster_id": 9,
+    "size": 4948,
+    "topic_counts": {
+      "season": 1445,
+      "nature": 2940,
+      "travel / exile": 779,
+      "farewell": 523,
+      "war / frontier": 107,
+      "memory / longing": 488,
+      "palace / solitude": 717
+    },
+    "topic_props": {
+      "season": 0.292,
+      "nature": 0.5942,
+      "travel / exile": 0.1574,
+      "farewell": 0.1057,
+      "war / frontier": 0.0216,
+      "memory / longing": 0.0986,
+      "palace / solitude": 0.1449
+    },
+    "residuals": {
+      "season": 3.368,
+      "nature": 4.844,
+      "travel / exile": 2.646,
+      "farewell": -0.441,
+      "war / frontier": -1.645,
+      "memory / longing": 0.91,
+      "palace / solitude": 3.046
+    },
+    "top_topic": "nature"
+  },
+  {
+    "cluster_id": 10,
+    "size": 4264,
+    "topic_counts": {
+      "season": 1183,
+      "nature": 2399,
+      "travel / exile": 664,
+      "farewell": 486,
+      "war / frontier": 76,
+      "memory / longing": 407,
+      "palace / solitude": 592
+    },
+    "topic_props": {
+      "season": 0.2774,
+      "nature": 0.5626,
+      "travel / exile": 0.1557,
+      "farewell": 0.114,
+      "war / frontier": 0.0178,
+      "memory / longing": 0.0955,
+      "palace / solitude": 0.1388
+    },
+    "residuals": {
+      "season": 1.283,
+      "nature": 1.701,
+      "travel / exile": 2.161,
+      "farewell": 1.238,
+      "war / frontier": -3.086,
+      "memory / longing": 0.171,
+      "palace / solitude": 1.725
+    },
+    "top_topic": "travel / exile"
+  },
+  {
+    "cluster_id": 11,
+    "size": 7225,
+    "topic_counts": {
+      "season": 2156,
+      "nature": 4273,
+      "travel / exile": 1058,
+      "farewell": 800,
+      "war / frontier": 137,
+      "memory / longing": 783,
+      "palace / solitude": 1043
+    },
+    "topic_props": {
+      "season": 0.2984,
+      "nature": 0.5914,
+      "travel / exile": 0.1464,
+      "farewell": 0.1107,
+      "war / frontier": 0.019,
+      "memory / longing": 0.1084,
+      "palace / solitude": 0.1444
+    },
+    "residuals": {
+      "season": 5.117,
+      "nature": 5.535,
+      "travel / exile": 0.727,
+      "farewell": 0.769,
+      "war / frontier": -3.409,
+      "memory / longing": 3.793,
+      "palace / solitude": 3.551
+    },
+    "top_topic": "nature"
+  },
+  {
+    "cluster_id": 12,
+    "size": 5827,
+    "topic_counts": {
+      "season": 1774,
+      "nature": 3518,
+      "travel / exile": 888,
+      "farewell": 646,
+      "war / frontier": 133,
+      "memory / longing": 530,
+      "palace / solitude": 818
+    },
+    "topic_props": {
+      "season": 0.3044,
+      "nature": 0.6037,
+      "travel / exile": 0.1524,
+      "farewell": 0.1109,
+      "war / frontier": 0.0228,
+      "memory / longing": 0.091,
+      "palace / solitude": 0.1404
+    },
+    "residuals": {
+      "season": 5.487,
+      "nature": 6.246,
+      "travel / exile": 1.854,
+      "farewell": 0.723,
+      "war / frontier": -1.209,
+      "memory / longing": -0.915,
+      "palace / solitude": 2.345
+    },
+    "top_topic": "nature"
+  },
+  {
+    "cluster_id": 13,
+    "size": 4796,
+    "topic_counts": {
+      "season": 1558,
+      "nature": 2912,
+      "travel / exile": 745,
+      "farewell": 529,
+      "war / frontier": 92,
+      "memory / longing": 435,
+      "palace / solitude": 749
+    },
+    "topic_props": {
+      "season": 0.3249,
+      "nature": 0.6072,
+      "travel / exile": 0.1553,
+      "farewell": 0.1103,
+      "war / frontier": 0.0192,
+      "memory / longing": 0.0907,
+      "palace / solitude": 0.1562
+    },
+    "residuals": {
+      "season": 7.712,
+      "nature": 5.989,
+      "travel / exile": 2.221,
+      "farewell": 0.537,
+      "war / frontier": -2.681,
+      "memory / longing": -0.888,
+      "palace / solitude": 5.168
+    },
+    "top_topic": "season"
+  },
+  {
+    "cluster_id": 14,
+    "size": 5553,
+    "topic_counts": {
+      "season": 1768,
+      "nature": 3487,
+      "travel / exile": 841,
+      "farewell": 577,
+      "war / frontier": 84,
+      "memory / longing": 553,
+      "palace / solitude": 902
+    },
+    "topic_props": {
+      "season": 0.3184,
+      "nature": 0.6279,
+      "travel / exile": 0.1514,
+      "farewell": 0.1039,
+      "war / frontier": 0.0151,
+      "memory / longing": 0.0996,
+      "palace / solitude": 0.1624
+    },
+    "residuals": {
+      "season": 7.366,
+      "nature": 8.545,
+      "travel / exile": 1.624,
+      "farewell": -0.873,
+      "war / frontier": -4.784,
+      "memory / longing": 1.197,
+      "palace / solitude": 6.859
+    },
+    "top_topic": "nature"
+  },
+  {
+    "cluster_id": 15,
+    "size": 6572,
+    "topic_counts": {
+      "season": 2103,
+      "nature": 4151,
+      "travel / exile": 1066,
+      "farewell": 780,
+      "war / frontier": 99,
+      "memory / longing": 679,
+      "palace / solitude": 1099
+    },
+    "topic_props": {
+      "season": 0.32,
+      "nature": 0.6316,
+      "travel / exile": 0.1622,
+      "farewell": 0.1187,
+      "war / frontier": 0.0151,
+      "memory / longing": 0.1033,
+      "palace / solitude": 0.1672
+    },
+    "residuals": {
+      "season": 8.265,
+      "nature": 9.699,
+      "travel / exile": 4.071,
+      "farewell": 2.699,
+      "war / frontier": -5.236,
+      "memory / longing": 2.285,
+      "palace / solitude": 8.541
+    },
+    "top_topic": "nature"
+  }
+]

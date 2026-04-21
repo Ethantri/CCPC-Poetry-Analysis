@@ -1,0 +1,482 @@
+[
+  {
+    "cluster_id": 0,
+    "archetype": "起＋  承＋  转＋  合－",
+    "size": 10641,
+    "dynasty_counts": {
+      "Song": 4867,
+      "Ming": 4244,
+      "Tang": 772,
+      "Yuan": 663,
+      "Jin": 79,
+      "Other": 16
+    },
+    "dynasty_props": {
+      "Song": 0.4574,
+      "Ming": 0.3988,
+      "Tang": 0.0725,
+      "Yuan": 0.0623,
+      "Jin": 0.0074,
+      "Other": 0.0015
+    },
+    "over_rep": {
+      "Song": 0.9757,
+      "Ming": 1.0677,
+      "Tang": 1.0028,
+      "Yuan": 0.857,
+      "Jin": 0.6193,
+      "Other": 2.3651
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 1,
+    "archetype": "起－  承＋  转＋  合＋",
+    "size": 8449,
+    "dynasty_counts": {
+      "Song": 3790,
+      "Ming": 3404,
+      "Tang": 574,
+      "Yuan": 592,
+      "Jin": 75,
+      "Other": 14
+    },
+    "dynasty_props": {
+      "Song": 0.4486,
+      "Ming": 0.4029,
+      "Tang": 0.0679,
+      "Yuan": 0.0701,
+      "Jin": 0.0089,
+      "Other": 0.0017
+    },
+    "over_rep": {
+      "Song": 0.9569,
+      "Ming": 1.0785,
+      "Tang": 0.939,
+      "Yuan": 0.9637,
+      "Jin": 0.7405,
+      "Other": 2.6064
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 2,
+    "archetype": "起＋  承＋  转－  合＋",
+    "size": 6735,
+    "dynasty_counts": {
+      "Song": 3054,
+      "Ming": 2720,
+      "Tang": 457,
+      "Yuan": 439,
+      "Jin": 58,
+      "Other": 7
+    },
+    "dynasty_props": {
+      "Song": 0.4535,
+      "Ming": 0.4039,
+      "Tang": 0.0679,
+      "Yuan": 0.0652,
+      "Jin": 0.0086,
+      "Other": 0.001
+    },
+    "over_rep": {
+      "Song": 0.9673,
+      "Ming": 1.0811,
+      "Tang": 0.9379,
+      "Yuan": 0.8965,
+      "Jin": 0.7184,
+      "Other": 1.6348
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 3,
+    "archetype": "起－  承－  转＋  合＋",
+    "size": 8832,
+    "dynasty_counts": {
+      "Song": 4180,
+      "Ming": 3363,
+      "Tang": 618,
+      "Yuan": 566,
+      "Jin": 94,
+      "Other": 11
+    },
+    "dynasty_props": {
+      "Song": 0.4733,
+      "Ming": 0.3808,
+      "Tang": 0.07,
+      "Yuan": 0.0641,
+      "Jin": 0.0106,
+      "Other": 0.0012
+    },
+    "over_rep": {
+      "Song": 1.0096,
+      "Ming": 1.0193,
+      "Tang": 0.9672,
+      "Yuan": 0.8814,
+      "Jin": 0.8879,
+      "Other": 1.9591
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 4,
+    "archetype": "起－  承＋  转＋  合－",
+    "size": 6627,
+    "dynasty_counts": {
+      "Song": 3143,
+      "Ming": 2383,
+      "Tang": 495,
+      "Yuan": 528,
+      "Jin": 74,
+      "Other": 4
+    },
+    "dynasty_props": {
+      "Song": 0.4743,
+      "Ming": 0.3596,
+      "Tang": 0.0747,
+      "Yuan": 0.0797,
+      "Jin": 0.0112,
+      "Other": 0.0006
+    },
+    "over_rep": {
+      "Song": 1.0117,
+      "Ming": 0.9626,
+      "Tang": 1.0325,
+      "Yuan": 1.0958,
+      "Jin": 0.9315,
+      "Other": 0.9494
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 5,
+    "archetype": "起＋  承－  转－  合－",
+    "size": 7789,
+    "dynasty_counts": {
+      "Song": 3690,
+      "Ming": 2901,
+      "Tang": 553,
+      "Yuan": 545,
+      "Jin": 94,
+      "Other": 6
+    },
+    "dynasty_props": {
+      "Song": 0.4737,
+      "Ming": 0.3724,
+      "Tang": 0.071,
+      "Yuan": 0.07,
+      "Jin": 0.0121,
+      "Other": 0.0008
+    },
+    "over_rep": {
+      "Song": 1.0106,
+      "Ming": 0.997,
+      "Tang": 0.9814,
+      "Yuan": 0.9624,
+      "Jin": 1.0068,
+      "Other": 1.2117
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 6,
+    "archetype": "起－  承＋  转－  合－",
+    "size": 6387,
+    "dynasty_counts": {
+      "Song": 3138,
+      "Ming": 2321,
+      "Tang": 412,
+      "Yuan": 434,
+      "Jin": 80,
+      "Other": 2
+    },
+    "dynasty_props": {
+      "Song": 0.4913,
+      "Ming": 0.3634,
+      "Tang": 0.0645,
+      "Yuan": 0.068,
+      "Jin": 0.0125,
+      "Other": 0.0003
+    },
+    "over_rep": {
+      "Song": 1.0481,
+      "Ming": 0.9728,
+      "Tang": 0.8916,
+      "Yuan": 0.9346,
+      "Jin": 1.0449,
+      "Other": 0.4925
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 7,
+    "archetype": "起－  承－  转－  合－",
+    "size": 6659,
+    "dynasty_counts": {
+      "Song": 3165,
+      "Ming": 2412,
+      "Tang": 519,
+      "Yuan": 474,
+      "Jin": 88,
+      "Other": 1
+    },
+    "dynasty_props": {
+      "Song": 0.4753,
+      "Ming": 0.3622,
+      "Tang": 0.0779,
+      "Yuan": 0.0712,
+      "Jin": 0.0132,
+      "Other": 0.0002
+    },
+    "over_rep": {
+      "Song": 1.0139,
+      "Ming": 0.9696,
+      "Tang": 1.0773,
+      "Yuan": 0.979,
+      "Jin": 1.1024,
+      "Other": 0.2362
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 8,
+    "archetype": "起－  承－  转－  合－",
+    "size": 7229,
+    "dynasty_counts": {
+      "Song": 3344,
+      "Ming": 2703,
+      "Tang": 555,
+      "Yuan": 546,
+      "Jin": 80,
+      "Other": 1
+    },
+    "dynasty_props": {
+      "Song": 0.4626,
+      "Ming": 0.3739,
+      "Tang": 0.0768,
+      "Yuan": 0.0755,
+      "Jin": 0.0111,
+      "Other": 0.0001
+    },
+    "over_rep": {
+      "Song": 0.9868,
+      "Ming": 1.001,
+      "Tang": 1.0612,
+      "Yuan": 1.0388,
+      "Jin": 0.9232,
+      "Other": 0.2176
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 9,
+    "archetype": "起－  承＋  转－  合－",
+    "size": 4948,
+    "dynasty_counts": {
+      "Song": 2389,
+      "Ming": 1770,
+      "Tang": 338,
+      "Yuan": 366,
+      "Jin": 85,
+      "Other": 0
+    },
+    "dynasty_props": {
+      "Song": 0.4828,
+      "Ming": 0.3577,
+      "Tang": 0.0683,
+      "Yuan": 0.074,
+      "Jin": 0.0172,
+      "Other": 0.0
+    },
+    "over_rep": {
+      "Song": 1.03,
+      "Ming": 0.9576,
+      "Tang": 0.9442,
+      "Yuan": 1.0174,
+      "Jin": 1.4331,
+      "Other": 0.0
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 10,
+    "archetype": "起－  承－  转－  合＋",
+    "size": 4264,
+    "dynasty_counts": {
+      "Song": 2140,
+      "Ming": 1454,
+      "Tang": 277,
+      "Yuan": 335,
+      "Jin": 57,
+      "Other": 1
+    },
+    "dynasty_props": {
+      "Song": 0.5019,
+      "Ming": 0.341,
+      "Tang": 0.065,
+      "Yuan": 0.0786,
+      "Jin": 0.0134,
+      "Other": 0.0002
+    },
+    "over_rep": {
+      "Song": 1.0706,
+      "Ming": 0.9128,
+      "Tang": 0.8979,
+      "Yuan": 1.0806,
+      "Jin": 1.1152,
+      "Other": 0.3689
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 11,
+    "archetype": "起－  承－  转－  合－",
+    "size": 7225,
+    "dynasty_counts": {
+      "Song": 3408,
+      "Ming": 2586,
+      "Tang": 533,
+      "Yuan": 597,
+      "Jin": 99,
+      "Other": 2
+    },
+    "dynasty_props": {
+      "Song": 0.4717,
+      "Ming": 0.3579,
+      "Tang": 0.0738,
+      "Yuan": 0.0826,
+      "Jin": 0.0137,
+      "Other": 0.0003
+    },
+    "over_rep": {
+      "Song": 1.0062,
+      "Ming": 0.9582,
+      "Tang": 1.0197,
+      "Yuan": 1.1365,
+      "Jin": 1.1431,
+      "Other": 0.4354
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 12,
+    "archetype": "起＋  承－  转－  合－",
+    "size": 5827,
+    "dynasty_counts": {
+      "Song": 2786,
+      "Ming": 2101,
+      "Tang": 439,
+      "Yuan": 434,
+      "Jin": 66,
+      "Other": 1
+    },
+    "dynasty_props": {
+      "Song": 0.4781,
+      "Ming": 0.3606,
+      "Tang": 0.0753,
+      "Yuan": 0.0745,
+      "Jin": 0.0113,
+      "Other": 0.0002
+    },
+    "over_rep": {
+      "Song": 1.0199,
+      "Ming": 0.9652,
+      "Tang": 1.0414,
+      "Yuan": 1.0244,
+      "Jin": 0.9449,
+      "Other": 0.2699
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 13,
+    "archetype": "起－  承－  转－  合－",
+    "size": 4796,
+    "dynasty_counts": {
+      "Song": 2215,
+      "Ming": 1766,
+      "Tang": 344,
+      "Yuan": 403,
+      "Jin": 68,
+      "Other": 0
+    },
+    "dynasty_props": {
+      "Song": 0.4618,
+      "Ming": 0.3682,
+      "Tang": 0.0717,
+      "Yuan": 0.084,
+      "Jin": 0.0142,
+      "Other": 0.0
+    },
+    "over_rep": {
+      "Song": 0.9852,
+      "Ming": 0.9857,
+      "Tang": 0.9914,
+      "Yuan": 1.1557,
+      "Jin": 1.1828,
+      "Other": 0.0
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 14,
+    "archetype": "起－  承－  转－  合－",
+    "size": 5553,
+    "dynasty_counts": {
+      "Song": 2557,
+      "Ming": 2042,
+      "Tang": 429,
+      "Yuan": 425,
+      "Jin": 100,
+      "Other": 0
+    },
+    "dynasty_props": {
+      "Song": 0.4605,
+      "Ming": 0.3677,
+      "Tang": 0.0773,
+      "Yuan": 0.0765,
+      "Jin": 0.018,
+      "Other": 0.0
+    },
+    "over_rep": {
+      "Song": 0.9823,
+      "Ming": 0.9844,
+      "Tang": 1.0679,
+      "Yuan": 1.0527,
+      "Jin": 1.5023,
+      "Other": 0.0
+    },
+    "dominant_dynasty": "Song"
+  },
+  {
+    "cluster_id": 15,
+    "archetype": "起－  承－  转－  合－",
+    "size": 6572,
+    "dynasty_counts": {
+      "Song": 3011,
+      "Ming": 2373,
+      "Tang": 537,
+      "Yuan": 544,
+      "Jin": 104,
+      "Other": 3
+    },
+    "dynasty_props": {
+      "Song": 0.4582,
+      "Ming": 0.3611,
+      "Tang": 0.0817,
+      "Yuan": 0.0828,
+      "Jin": 0.0158,
+      "Other": 0.0005
+    },
+    "over_rep": {
+      "Song": 0.9774,
+      "Ming": 0.9666,
+      "Tang": 1.1294,
+      "Yuan": 1.1385,
+      "Jin": 1.3201,
+      "Other": 0.718
+    },
+    "dominant_dynasty": "Song"
+  }
+]

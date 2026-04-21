@@ -1,0 +1,8 @@
+dynasty,dynasty_start_year,poem_count,average_sentiment_score,median_sentiment_score,min_sentiment_score,max_sentiment_score,sentiment_model,bucket_0-20_count,bucket_0-20_share_pct,bucket_20-40_count,bucket_20-40_share_pct,bucket_40-60_count,bucket_40-60_share_pct,bucket_60-80_count,bucket_60-80_share_pct,bucket_80-100_count,bucket_80-100_share_pct
+NanBei,420,1,99.91,99.91,99.91,99.91,SnowNLP,0,0.0,0,0.0,0,0.0,0,0.0,1,100.0
+Sui,581,10,51.11,65.46,0.73,99.93,SnowNLP,4,40.0,0,0.0,1,10.0,3,30.0,2,20.0
+Tang,618,774,72.45,88.52,0.12,100.0,SnowNLP,100,12.92,58,7.49,64,8.27,98,12.66,454,58.66
+Song,960,4172,71.08,88.03,0.0,100.0,SnowNLP,561,13.45,381,9.13,355,8.51,492,11.79,2383,57.12
+Jin,1115,112,77.24,92.94,2.5,100.0,SnowNLP,10,8.93,10,8.93,8,7.14,9,8.04,75,66.96
+Yuan,1271,746,73.09,88.43,0.01,100.0,SnowNLP,85,11.39,64,8.58,57,7.64,103,13.81,437,58.58
+Ming,1368,4161,72.92,89.13,0.04,100.0,SnowNLP,513,12.33,341,8.2,313,7.52,529,12.71,2465,59.24

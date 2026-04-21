@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Large generated data (reproducible via scripts)
+data/ccpc_sentiment_map.json
+data/ccpc_clusters.json
+data/ccpc_cluster_contents.json
+
+# OS
+.DS_Store
